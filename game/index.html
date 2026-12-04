@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Charter</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #05070f; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  #selftest { position: fixed; inset: 0; overflow: auto; background: #05070f; color: #dfe8ff;
+    font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; padding: 16px; margin: 0; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Starlight Charter: fly a survey ship, slingshot around planets, scan worlds, finish the charter"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
